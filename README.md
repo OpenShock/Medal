@@ -13,3 +13,11 @@ Download the latest [OpenShock Desktop](https://github.com/OpenShock/Desktop/rel
 
 ## Credits
 [Myrkur](https://github.com/Myrkie) the original author of the Medal.TV integration in ShockOSC.
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
